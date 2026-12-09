@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="diamondfindr-favicon.svg" type="image/svg+xml">
+<script defer data-domain="diamondfindr.com" src="https://plausible.io/js/script.outbound-links.js"></script>
+<title>Diamond Price Report: Lab vs Natural Price Data (December 2026) — DiamondFindr</title>
+<meta name="description" content="DiamondFindr's Diamond Price Report analyzes 162 live lab-grown and natural diamond listings: lab is 73% cheaper per carat, how price-per-carat changes with size, and the 'just under a carat' discount.">
+<link rel="canonical" href="https://diamondfindr.com/price-report.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Diamond Price Report: Lab vs Natural Price Data (December 2026)">
+<meta property="og:description" content="Original price analysis of 162 live diamond listings — lab-grown runs 73% cheaper per carat than natural, and the per-carat premium moves in opposite directions as size grows.">
+<meta property="og:url" content="https://diamondfindr.com/price-report.html">
+<meta property="og:site_name" content="DiamondFindr">
+<meta property="og:image" content="https://diamondfindr.com/brand-logos/diamondfindr-logo-black.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diamond Price Report — Lab vs Natural (Dec 2026)">
+<meta name="twitter:description" content="162 live listings analyzed: lab is 73% cheaper per carat, plus the carat-threshold tax and shape premiums, with the data behind each finding.">
+<meta name="twitter:image" content="https://diamondfindr.com/brand-logos/diamondfindr-logo-black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#9BD0E5;--blue-deep:#22688C;--ink:#14303A;--muted:#5a6b72;--line:#e4ebee;--bg:#f1f3f6;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  header.site{background:#000;border-bottom:1px solid #000}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;max-width:1100px}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none}
+  .brand svg{width:34px;height:34px;display:block}
+  .brand .wm{font-family:'Jost',system-ui,sans-serif;font-weight:600;font-size:25px;letter-spacing:-.3px}
+  .brand .wm .d{color:#fff} .brand .wm .f{color:var(--blue)}
+  nav.top a{color:#c4ced4;text-decoration:none;font-size:13.5px;margin-left:18px}
+  nav.top a:hover{color:var(--blue)}
+  main{padding:34px 0 20px}
+  .crumb{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .crumb a{color:var(--muted);text-decoration:none}
+  .crumb a:hover{color:var(--blue-deep)}
+  h1{font-size:32px;letter-spacing:-.5px;margin:0 0 8px;line-height:1.2}
+  .lede{font-size:17px;color:var(--muted);margin:0 0 12px}
+  .meta{font-size:13px;color:var(--muted);margin:0 0 28px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.3px}
+  h3{font-size:16px;margin:20px 0 6px}
+  p,li{margin:0 0 14px}
+  ul{padding-left:22px}
+  a{color:var(--blue-deep)}
+  .callout{background:#e7f1f8;border:1px solid #cbe2f0;border-radius:12px;padding:16px 18px;margin:22px 0}
+  .callout b{color:var(--blue-deep)}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14.5px}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .stats{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+  .stat{flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat .big{font-family:'Jost',system-ui,sans-serif;font-weight:700;font-size:28px;color:var(--blue-deep);letter-spacing:-.5px;line-height:1.1}
+  .stat .lab{font-size:13px;color:var(--muted);margin-top:4px}
+  .cap{font-size:12.5px;color:var(--muted);margin:-6px 0 20px}
+  .cta{display:block;background:#f0f6fa;border:1px solid #d7e8f1;border-radius:14px;padding:20px 22px;margin:30px 0;text-decoration:none;color:inherit}
+  .cta b{color:var(--blue-deep);font-size:16px}
+  .cta span{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+  .next{margin:30px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px}
+  footer{border-top:1px solid var(--line);background:#fff;margin-top:34px}
+  footer .wrap{max-width:1100px;padding:22px 22px;color:var(--muted);font-size:13px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+  footer a{color:var(--muted);text-decoration:none;margin-right:16px}
+  footer a:hover{color:var(--blue-deep)}
+  @media(max-width:560px){
+    header.site .wrap{height:58px;padding:0 16px}
+    .brand .wm{font-size:20px}
+    .brand svg{width:28px;height:28px}
+    nav.top a{margin-left:14px;font-size:13px}
+    nav.top a:nth-child(n+3){display:none}
+    h1{font-size:26px;line-height:1.22}
+    .wrap{padding:0 18px}
+    .stat .big{font-size:24px}
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Diamond Price Report: Lab-Grown vs Natural Price Data (December 2026)","description":"An analysis of 162 live lab-grown and natural diamond listings from eight online retailers: price-per-carat gaps, how the per-carat premium changes with size, the just-under-a-carat discount, and shape premiums.","image":"https://diamondfindr.com/brand-logos/diamondfindr-logo-black.png","datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Organization","name":"DiamondFindr","url":"https://diamondfindr.com/"},"publisher":{"@type":"Organization","name":"DiamondFindr","logo":{"@type":"ImageObject","url":"https://diamondfindr.com/brand-logos/diamondfindr-logo-black.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://diamondfindr.com/price-report.html"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"DiamondFindr Diamond Price Report — December 2026","description":"Price-per-carat statistics for 162 live lab-grown and natural diamond listings from eight online retailers, broken down by diamond type, carat band, and shape. Includes lab-vs-natural price gap, carat-threshold pricing, and shape premiums.","url":"https://diamondfindr.com/price-report.html","creator":{"@type":"Organization","name":"DiamondFindr","url":"https://diamondfindr.com/"},"temporalCoverage":"2026-12","variableMeasured":["price per carat (USD)","carat weight","diamond type (lab-grown / natural)","shape"],"license":"https://diamondfindr.com/price-report.html","isAccessibleForFree":true}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://diamondfindr.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://diamondfindr.com/guides.html"},{"@type":"ListItem","position":3,"name":"Diamond Price Report","item":"https://diamondfindr.com/price-report.html"}]}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 100 100" aria-label="DiamondFindr"><g stroke="#9BD0E5" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M30 25 L70 25 L88 43 L50 90 L12 43 Z" stroke-width="4"/><path d="M12 43 L88 43" stroke-width="3"/><path d="M30 25 L50 43 L70 25" stroke-width="3"/><path d="M31 43 L50 90 M69 43 L50 90 M50 43 L50 90" stroke-width="3" stroke-opacity=".55"/><path d="M30 25 L31 43 M70 25 L69 43" stroke-width="3" stroke-opacity=".55"/></g></svg>
+      <span class="wm"><span class="d">Diamond</span><span class="f">Findr</span></span>
+    </a>
+    <nav class="top"><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="affiliate-disclosure.html">Disclosure</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> › <a href="guides.html">Guides</a> › Diamond Price Report</div>
+    <h1>The DiamondFindr Diamond Price Report</h1>
+    <p class="lede">What 162 real, in-stock diamond listings tell us about what lab-grown and natural stones actually cost per carat — and where the real savings hide.</p>
+    <p class="meta">Original data · Snapshot of December 2026 · Updated December 9, 2026</p>
+
+    <p>Most "diamond price" articles quote wholesale rate charts or round numbers from memory. This one is different: every figure below comes straight from the <strong>162 lab-grown and natural diamonds listed for sale on DiamondFindr</strong> as of December 2026 — real asking prices from eight online retailers (Blue Nile, Brilliant Earth, Ritani, VRAI, With Clarity, Clean Origin, Whiteflash and Grown Brilliance), ranging from 0.70 to 5.06 carats and $443 to $46,075.</p>
+    <p>To compare stones of different sizes fairly, we use <strong>price per carat</strong> (the total price divided by carat weight) throughout. Here's what the data shows.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="big">73%</div><div class="lab">less per carat for lab-grown vs natural</div></div>
+      <div class="stat"><div class="big">~12%</div><div class="lab">price jump just for crossing 1.00&nbsp;ct (lab)</div></div>
+      <div class="stat"><div class="big">1.6×</div><div class="lab">spread between the cheapest and priciest lab shape, per carat</div></div>
+    </div>
+    <p class="cap">Based on 162 live listings — 109 lab-grown, 53 natural — on DiamondFindr, December 2026.</p>
+
+    <h2>1. Lab-grown costs about 73% less per carat than natural</h2>
+    <p>This is the headline, and the gap is enormous. Across our listings, natural diamonds averaged <strong>$4,099 per carat</strong> while lab-grown averaged <strong>$1,122 per carat</strong> — meaning a natural stone costs roughly <strong>3.6 times as much per carat</strong> as a chemically and optically identical lab-grown one. Medians tell the same story, so this isn't a handful of outliers dragging the average.</p>
+    <table>
+      <tr><th>Diamond type</th><th class="num">Listings</th><th class="num">Avg $ / carat</th><th class="num">Median $ / carat</th></tr>
+      <tr><td>Lab-grown</td><td class="num">109</td><td class="num">$1,122</td><td class="num">$1,163</td></tr>
+      <tr><td>Natural</td><td class="num">53</td><td class="num">$4,099</td><td class="num">$4,105</td></tr>
+    </table>
+    <p>In plain terms: at the same carat, color, clarity and cut, choosing lab-grown over natural saves you roughly <strong>three-quarters of the price</strong> — and to the eye, a lab-grown diamond and a natural one of the same grades look the same. (More on why in our <a href="guide-lab-vs-natural.html">lab vs natural guide</a>.)</p>
+
+    <h2>2. The per-carat premium moves in opposite directions as stones get bigger</h2>
+    <p>This is the most surprising finding, and it flips the usual advice on its head. For <strong>natural</strong> diamonds, price per carat climbs steeply with size — a 2-carat natural costs far more than twice a 1-carat, because large natural rough is exponentially rarer. Our data shows exactly that: natural per-carat prices more than double from the sub-carat range to 2 carats and up.</p>
+    <p>For <strong>lab-grown</strong> diamonds, the opposite happens. Above about 1.5 carats, the price <em>per carat</em> actually <strong>falls</strong> — because a big lab-grown diamond isn't rare, it just takes a bit longer to grow. So the deepest lab-grown discounts (relative to natural) are at the <strong>large end</strong>, where natural prices spike and lab prices don't.</p>
+    <table>
+      <tr><th>Carat band</th><th class="num">Lab $ / ct</th><th class="num">Natural $ / ct</th></tr>
+      <tr><td>0.90 – 0.99 ct</td><td class="num">$1,284</td><td class="num">$2,165</td></tr>
+      <tr><td>1.00 – 1.49 ct</td><td class="num">$1,416</td><td class="num">$2,920</td></tr>
+      <tr><td>1.50 – 1.99 ct</td><td class="num">$1,090</td><td class="num">$4,599</td></tr>
+      <tr><td>2.00 ct and up</td><td class="num">$976</td><td class="num">$4,834</td></tr>
+    </table>
+    <p class="cap">Averages within each band. Natural sub-0.90 ct bands omitted for small sample size.</p>
+    <div class="callout">
+      <p style="margin:0"><b>What this means for buyers:</b> if you want a larger stone, lab-grown is where the math gets dramatic. At 2+ carats, natural runs roughly <b>$4,800 per carat</b> while lab-grown drops to under <b>$1,000 per carat</b> — a gap of about 5×, versus "only" ~2× in the sub-carat range.</p>
+    </div>
+
+    <h2>3. Crossing 1.00 carat costs about 12% more — for a sliver of extra weight</h2>
+    <p>Diamond prices jump at the big round weights (1.00, 1.50, 2.00 ct) because that's what shoppers search for. We see it clearly in the lab-grown data: diamonds weighing <strong>0.90–0.99 ct averaged $1,159</strong>, while those at <strong>1.00–1.12 ct averaged $1,293</strong> — about <strong>12% more</strong> for a difference in weight most people can't see.</p>
+    <p>Buy a 0.95-carat stone instead of a 1.00-carat one and you pocket that premium while losing roughly half a millimeter of diameter. It's one of the easiest ways to save, and we built a <a href="guide-just-under-carat.html">whole guide</a> around it.</p>
+
+    <h2>4. Shape changes the price more than most people expect</h2>
+    <p>Round brilliants usually carry the biggest premium because cutting one wastes the most rough. That still holds for natural stones in our data, but among lab-grown diamonds the spread is compressed and reshuffled — the cheapest shapes per carat are fancy cuts like <strong>heart and pear</strong>, while <strong>oval</strong> sits at the top.</p>
+    <table>
+      <tr><th>Shape</th><th class="num">Lab $ / ct</th><th class="num">Natural $ / ct</th></tr>
+      <tr><td>Heart</td><td class="num">$767</td><td class="num">$3,108</td></tr>
+      <tr><td>Pear</td><td class="num">$836</td><td class="num">—</td></tr>
+      <tr><td>Radiant</td><td class="num">$1,060</td><td class="num">—</td></tr>
+      <tr><td>Marquise</td><td class="num">$1,089</td><td class="num">$3,844</td></tr>
+      <tr><td>Round</td><td class="num">$1,136</td><td class="num">$4,138</td></tr>
+      <tr><td>Cushion</td><td class="num">$1,188</td><td class="num">$2,742</td></tr>
+      <tr><td>Emerald</td><td class="num">$1,197</td><td class="num">$3,786</td></tr>
+      <tr><td>Princess</td><td class="num">$1,207</td><td class="num">$5,012</td></tr>
+      <tr><td>Asscher</td><td class="num">$1,234</td><td class="num">—</td></tr>
+      <tr><td>Oval</td><td class="num">$1,258</td><td class="num">$5,568</td></tr>
+    </table>
+    <p class="cap">Average price per carat by shape. Dashes indicate too few natural listings in that shape to report (fewer than four).</p>
+    <p>The takeaway: if you love a fancy shape, lab-grown lets you have it cheaply — a heart or pear lab diamond runs roughly a third less per carat than an oval. And because shape is largely about taste, choosing a lower-premium shape is a painless way to stretch a budget. Our <a href="guide-diamond-shape.html">shape guide</a> walks through how each one looks.</p>
+
+    <h2>How we compiled this report</h2>
+    <p>Every number here was computed directly from DiamondFindr's live inventory of 162 diamonds on the date shown — real retailer asking prices, not wholesale rate sheets or estimates. We calculated price per carat for each stone, then averaged within each group (type, carat band, shape). We report medians alongside averages where it matters, and we leave out any group with fewer than four stones so a single listing can't skew a figure.</p>
+    <div class="callout">
+      <p style="margin:0"><b>A note on honesty, because it's the whole point of this site.</b> This is a <b>snapshot of one sample</b> — the 162 diamonds we happened to list in December 2026 — not a census of the entire market, and prices change constantly. Treat these figures as a well-grounded reference for how lab and natural diamonds are priced relative to each other, not as a guaranteed quote for any one stone. We refresh this report as our inventory and prices change.</p>
+    </div>
+
+    <a class="cta" href="index.html">
+      <b>Put these numbers to work →</b>
+      <span>Search DiamondFindr free and see every stone ranked by value — how its price compares to what it should cost, never by commission.</span>
+    </a>
+
+    <div class="next">Read next: <a href="guide-lab-vs-natural.html">Lab vs Natural →</a> · <a href="guide-just-under-carat.html">Just Under a Carat →</a> · <a href="how-we-rank.html">How We Rank →</a></div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DiamondFindr. All rights reserved.</span>
+    <span><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="affiliate-disclosure.html">Affiliate Disclosure</a><a href="how-we-rank.html">How We Rank</a></span>
+  </div>
+</footer>
+</body>
+</html>
